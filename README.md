@@ -17,7 +17,7 @@ real picture. No guilt, just what actually happened and what helped.
 - **Daily score**: end a session or a day with "how was it?" Good, bad, or in between.
 - **Track anything**: commute, reading, comics, social media, sleep, nature, family time, gym.
 - **Insights**: sleep quality, body progress, where your time piled up, and the "oh, that actually helped" moments.
-- - **Tasks and planning**: a task manager and calendar in one place. Plan your
+- **Tasks and planning**: a task manager and calendar in one place. Plan your
   day ahead of time, then see how the plan matched what really happened.
 - **Plan ahead**: tasks and a calendar, so you can decide where your time goes before it's gone.
 - **Focus timer**: a pomodoro clock with all the features you'd want.
