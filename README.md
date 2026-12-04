@@ -1,4 +1,4 @@
-# NerdHabit
+# nerdhabit
 
 *Where did the day go?*
 
