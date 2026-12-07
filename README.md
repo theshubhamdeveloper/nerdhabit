@@ -44,6 +44,7 @@ Early idea. Things will change.
 
 ## Development
 
-Install dependencies with `bun install`, then start the dev server with `bun run dev`.
+Requires Bun and Rust 1.94+. Install dependencies with `bun install`, then start the dev server with `bun run dev`.
 Run `bun run check` to check the app and `bun run build` to create a production build.
 Run the desktop app with `bun run tauri:dev` or package it with `bun run tauri:build`.
+SQLite is managed in Rust with `rusqlite`. Regenerate typed commands with `bun run tauri:bindings`, then use `commands.databaseStatus()` from `#lib/bindings`.
