@@ -41,3 +41,8 @@ real picture. No guilt, just what actually happened and what helped.
 ## Status
 
 Early idea. Things will change.
+
+## Development
+
+Install dependencies with `bun install`, then start the dev server with `bun run dev`.
+Run `bun run check` to check the app and `bun run build` to create a production build.
