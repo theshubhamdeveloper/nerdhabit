@@ -46,3 +46,4 @@ Early idea. Things will change.
 
 Install dependencies with `bun install`, then start the dev server with `bun run dev`.
 Run `bun run check` to check the app and `bun run build` to create a production build.
+Run the desktop app with `bun run tauri:dev` or package it with `bun run tauri:build`.
