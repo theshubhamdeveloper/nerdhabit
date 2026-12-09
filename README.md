@@ -1,6 +1,6 @@
 # nerdhabit
 
-*Where did the day go?*
+_Where did the day go?_
 
 A life tracker that cares about the whole day, not just the productive part.
 
@@ -24,7 +24,7 @@ real picture. No guilt, just what actually happened and what helped.
 - **Habits**: small things, repeated, made visible.
 - **Projects**: follow long work from start to finish.
 - **Play**: streaks, levels, and shared challenges or leaderboards (opt-in) (planning).
-- **AI companion** *(paid)*: summarizes your life, spots patterns, and helps you plan ahead. More experiments later (planning).
+- **AI companion** _(paid)_: summarizes your life, spots patterns, and helps you plan ahead. More experiments later (planning).
 
 ## How it should feel
 
